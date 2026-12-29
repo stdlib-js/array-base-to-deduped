@@ -4,7 +4,17 @@
 
 <section class="release" id="unreleased">
 
-## Unreleased (2026-12-17)
+## Unreleased (2026-12-29)
+
+<section class="bug-fixes">
+
+### Bug Fixes
+
+-   [`7c49f2c`](https://github.com/stdlib-js/stdlib/commit/7c49f2c843fa240adcc0a74bd641798d12d635ea) - return current elements for allowed duplicates [(#17929)](https://github.com/stdlib-js/stdlib/pull/17929)
+
+</section>
+
+<!-- /.bug-fixes -->
 
 <section class="commits">
 
@@ -12,6 +22,7 @@
 
 <details>
 
+-   [`7c49f2c`](https://github.com/stdlib-js/stdlib/commit/7c49f2c843fa240adcc0a74bd641798d12d635ea) - **fix:** return current elements for allowed duplicates [(#17929)](https://github.com/stdlib-js/stdlib/pull/17929) _(by Ujjwal Verma)_
 -   [`092c26e`](https://github.com/stdlib-js/stdlib/commit/092c26e78e05a78be60e0fa6ee58f3421f497705) - **refactor:** align and simplify `array` TypeScript declarations [(#12366)](https://github.com/stdlib-js/stdlib/pull/12366) _(by Philipp Burckhardt)_
 -   [`d660241`](https://github.com/stdlib-js/stdlib/commit/d660241b4827a4c598b2334173552247ad4b839f) - **bench:** refactor to use string interpolation in `array` [(#11414)](https://github.com/stdlib-js/stdlib/pull/11414) _(by Karan Anand, Athan Reines)_
 
@@ -25,11 +36,12 @@
 
 ### Contributors
 
-A total of 3 people contributed to this release. Thank you to the following contributors:
+A total of 4 people contributed to this release. Thank you to the following contributors:
 
 -   Athan Reines
 -   Karan Anand
 -   Philipp Burckhardt
+-   Ujjwal Verma
 
 </section>
 
